@@ -56,11 +56,17 @@ npm install
 
 ### 2. Environment configuration
 
-Update the existing `.env` file and specify your DocSpace portal address:
+Copy `.env.example` to `.env` and specify your DocSpace portal address:
+
+```bash
+cp .env.example .env
+```
 
 ```env
 PORTAL_SRC=https://your-docspace-portal.com
 ```
+
+The `.env` file is ignored by git — never commit it, since it may contain your admin API key.
 
 ### 3. Start the local server
 
